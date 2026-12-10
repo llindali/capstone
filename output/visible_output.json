@@ -1,0 +1,77 @@
+{
+  "run_date": "2026-12-10",
+  "corporate": {
+    "ticker": "LLY",
+    "as_of": "2026-09-08",
+    "reference_price": 1123.91,
+    "hypothetical_reference_override": false,
+    "dcf_per_share": 754.1949769450913,
+    "value_reference_gap": -0.3289542962113592,
+    "terminal_value_share": 0.7835636191350994,
+    "wacc": 0.09
+  },
+  "interface": {
+    "rule": "Illustrative veto: 20% LLY DCF/reference margin permits VT 70% cap; otherwise VT 30% cap",
+    "warning": "LLY is a single issuer; VT is diversified. The transfer is an UNVALIDATED research-policy scenario, not an approved Apex mandate or forecast of VT.",
+    "applied_cap": 0.3,
+    "original_cap": 0.7,
+    "portfolio_changed": true
+  },
+  "portfolio": {
+    "original": {
+      "weights": {
+        "SGOV": 0.55,
+        "BND": 0.0,
+        "VT": 0.45
+      },
+      "net_return_estimate": 0.07146137504816424,
+      "annualized_volatility": 0.06769842204186051,
+      "reserve_usd": 27500000.000000004,
+      "one_way_turnover": 0.52,
+      "estimated_net_target_met": true,
+      "checks": {
+        "fully invested": true,
+        "long only / no leverage": true,
+        "cash/Treasury buffer": true,
+        "signal equity cap (design assumption)": true
+      },
+      "failed_rules": [],
+      "mandate_verdict": "UNVERIFIED: 5% issuer policy/look-through, risk budget and ten-year objective unresolved"
+    },
+    "integrated": null,
+    "inputs": {
+      "months": 60,
+      "annual_fee": 0.0025,
+      "VT_estimate_shift": 0.0,
+      "reserve_minimum": 0.03,
+      "equity_cap": 0.3,
+      "target": 0.07,
+      "planning_inflation": 0.025,
+      "initial_nav": 50000000
+    },
+    "data_observation_end": "2026-09-30",
+    "signal": {
+      "name": "12-month VT total-return proxy momentum",
+      "value": 0.1645452402354033,
+      "observation_end": "2026-09-30",
+      "snapshot_verified_available_by": "2026-11-10",
+      "earliest_proposed_execution": "2026-11-12",
+      "equity_cap": 0.7,
+      "rule": "Positive momentum: VT <=70%; otherwise VT <=30%.",
+      "vintage_limit": "Vendor-adjusted snapshot retrieved from GitHub on Nov 10; not a historical vintage."
+    }
+  },
+  "risk": {
+    "stale": true,
+    "corporate_age_days": 93,
+    "portfolio_age_days": 71,
+    "issuer_limit_unverified": true,
+    "ten_year_target_unverified": true
+  },
+  "committee": {
+    "finance": "WATCH/DEFER LLY; REJECT live Apex adoption; 0% live allocation",
+    "system": "REVISE/DEFER system approval",
+    "live_allocation_usd": 0,
+    "reversal": "Refresh/align source vintages; committee-approve cross-asset mapping, issuer risk limits and independent model checks"
+  }
+}
