@@ -1,0 +1,43 @@
+Hi, my name is Linda Li, and this is my FIN 43900 capstone project.
+
+For this project, I used ChatGPT and Codex to assist with implementation, integration, testing, and documentation. I also used Claude 3.5 Sonnet for the manual generative AI component.
+
+This project is for educational purposes and is not investment advice.
+
+The objective of my capstone was to integrate my previous corporate finance and investment management projects into one system that supports an investment committee decision.
+
+My first project focused on developing a discounted cash flow valuation for Eli Lilly. My second project focused on developing a portfolio optimization application for the Apex Endowment.
+
+Rather than developing an entirely new system, I reused the financial models from both projects and created an integration layer that allows the corporate valuation to influence a portfolio constraint.
+
+Specifically, the system compares Eli Lilly's intrinsic value to its historical reference price. This valuation gap determines an illustrative allocation ceiling for VT, which is then passed into the portfolio optimization model.
+
+I used generative AI throughout the development process to assist with combining the two existing codebases, identifying potential errors, developing validation tests, and improving documentation.
+
+I also incorporated a generative AI component directly into the system. Its purpose is to translate deterministic financial results into a concise explanation that an investment committee can understand.
+
+To reduce the risk of hallucinations, the prompt restricts the model to specific numerical facts. The application also contains a validation function that identifies unsupported numbers and prohibited trading language.
+
+I initially attempted to connect the application to Purdue GenAI Studio using an API key.
+
+Although I successfully obtained an API key and cloned the repository, I encountered an environment limitation because I was working on a school-managed desktop.
+
+Python was unavailable, and attempting to install it resulted in an access-denied error.
+
+As a result, I used the documented manual fallback through Purdue GenAI Studio. I preserved the prompt, the generated response, and the subsequent validation in my repository.
+
+The AI response correctly reproduced the numerical results, including Eli Lilly's intrinsic valuation of $754.19, its negative 32.90% valuation gap, and the 30% illustrative VT allocation ceiling.
+
+However, numerical accuracy alone does not make the response appropriate for investment committee use.
+
+During the AI-assisted review, we identified that the response did not adequately distinguish between the original feasible portfolio and the integrated portfolio, which became infeasible under the additional constraint.
+
+The response also omitted important risks, including stale financial data, unresolved issuer concentration requirements, and the unverified ten-year investment objective.
+
+For these reasons, I decided to reject the generated narrative for committee use.
+
+This experience demonstrated that generative AI can improve the efficiency of financial analysis and communication, but it cannot replace financial judgment.
+
+Although the model accurately reproduced the numbers, it did not provide sufficient context to support an investment decision.
+
+Ultimately, the deterministic financial results remain separate from the AI-generated explanation, and the system does not authorize live capital deployment.
