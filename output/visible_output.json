@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-10",
+  "run_date": "2026-12-11",
   "corporate": {
     "ticker": "LLY",
     "as_of": "2026-09-08",
@@ -63,8 +63,8 @@
   },
   "risk": {
     "stale": true,
-    "corporate_age_days": 93,
-    "portfolio_age_days": 71,
+    "corporate_age_days": 94,
+    "portfolio_age_days": 72,
     "issuer_limit_unverified": true,
     "ten_year_target_unverified": true
   },
