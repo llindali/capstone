@@ -1,0 +1,73 @@
+Hi, my name is Linda Li.
+
+I used ChatGPT and Codex to assist with developing and documenting this system, and Claude 3.5 Sonnet for the manual AI component.
+
+This is for educational purposes and is not investment advice.
+
+My recommendation to the investment committee is to defer initiating a position in Eli Lilly, reject live capital deployment of the Apex portfolio process, and defer approval of the integrated system until additional validation is completed.
+
+I recommend authorizing zero dollars in live capital deployment at this time.
+
+The corporate finance component estimates Eli Lilly's intrinsic value at $754.19 per share compared to its historical September 8 reference price of $1,123.91.
+
+This represents a valuation gap of approximately negative 32.90%.
+
+The original valuation scenarios range from approximately $398 in the downside case to $1,228 in the upside case.
+
+These figures reflect different financial assumptions rather than a statistical confidence interval.
+
+Additionally, approximately 78.4% of enterprise value comes from terminal value, making the valuation particularly sensitive to assumptions regarding long-term growth and the discount rate.
+
+Based on this evidence, I recommend maintaining a watch or defer position rather than initiating an investment.
+
+The original Apex portfolio optimization model identified a research allocation of 55% SGOV, 0% BND, and 45% VT.
+
+This portfolio produces an estimated net annual return of 7.15%, slightly exceeding the assumed 7% nominal return hurdle.
+
+However, after incorporating the corporate valuation signal, the illustrative VT allocation ceiling decreases to 30%.
+
+Under this additional constraint, the portfolio optimizer cannot identify a feasible allocation that satisfies the same return hurdle.
+
+Rather than relaxing the constraints simply to produce a feasible result, I recommend rejecting live deployment.
+
+To demonstrate how the two components interact, I will change the historical reference price to a hypothetical value of $500 while leaving the other assumptions unchanged.
+
+This is not an actual market price or a trading recommendation.
+
+Under this hypothetical scenario, the valuation gap becomes positive enough to permit the higher VT allocation ceiling.
+
+The original research allocation becomes feasible again.
+
+This demonstrates that the corporate valuation input materially affects the portfolio optimization results.
+
+However, this does not validate the underlying relationship between Eli Lilly and VT.
+
+There are several material risks that prevent me from recommending live adoption.
+
+First, the financial information is historical and requires updating.
+
+Second, Eli Lilly is an individual company, while VT represents a diversified global equity portfolio. A single company's valuation cannot automatically establish the appropriate allocation to a global equity fund.
+
+Third, the portfolio's issuer concentration requirements and long-term investment objectives remain unverified.
+
+Finally, the generative AI narrative did not sufficiently communicate these limitations, which resulted in my decision to reject its use for committee reporting.
+
+I would reconsider my recommendation if several conditions were satisfied.
+
+The financial data would need to be refreshed and aligned across both components.
+
+The relationship between the corporate valuation and portfolio allocation constraint would need independent financial justification and formal committee approval.
+
+The portfolio would also need to satisfy the outstanding issuer concentration, risk, and long-term investment requirements.
+
+Finally, the system would need additional independent validation and reproducibility checks.
+
+My final recommendation is to authorize continued research and validation, but not live capital deployment.
+
+From a financial perspective, I recommend deferring an Eli Lilly investment and rejecting live adoption of the Apex portfolio process.
+
+From a system perspective, I recommend revising and deferring approval of the integrated application.
+
+The system demonstrates the potential benefits of combining corporate finance, investment management, and generative AI. However, its current limitations prevent it from being appropriate for real investment decisions.
+
+Thank you.
