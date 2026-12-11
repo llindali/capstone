@@ -1,0 +1,93 @@
+Hi, my name is Linda Li, and this is the technical walkthrough of my FIN 43900 capstone.
+
+I used ChatGPT and Codex to assist with implementation, testing, and documentation, and Claude 3.5 Sonnet for the manual AI component.
+
+This is for educational purposes and is not investment advice.
+
+The application consists of five primary components: the corporate valuation model, the portfolio optimization model, the integration layer, the Streamlit interface, and the generative AI component.
+
+The corporate finance component was inherited from my first project, which focused on Eli Lilly.
+
+The model uses historical financial information and operating assumptions to forecast future financial performance.
+
+It calculates free cash flow to the firm, discounts the projected cash flows using the weighted average cost of capital, and incorporates a terminal value to estimate enterprise value.
+
+After adjusting for the equity bridge and shares outstanding, the model produces an estimated intrinsic value per share.
+
+The baseline uses a 9% WACC and a 2.5% terminal growth rate.
+
+Under these assumptions, the model estimates an intrinsic value of $754.19 compared to a historical reference price of $1,123.91.
+
+This represents a negative valuation gap of approximately 32.90%.
+
+The investment management component was inherited from my second project, which focused on the Apex Endowment.
+
+The portfolio consists of three eligible assets: SGOV, BND, and VT.
+
+The engine calculates historical monthly returns, estimates annualized returns and covariance, and evaluates potential portfolios using a five-percentage-point allocation grid.
+
+The objective is to minimize portfolio volatility while satisfying the assumed return hurdle and portfolio constraints.
+
+The original baseline allocation consists of 55% SGOV, 0% BND, and 45% VT.
+
+This produces an estimated annual net return of 7.15% and annualized volatility of 6.77%.
+
+However, these estimates do not establish that the portfolio satisfies every requirement of the actual investment mandate.
+
+The most important new component of my capstone is the integration layer.
+
+The system calculates the valuation gap by dividing the estimated intrinsic value by the reference price and subtracting one.
+
+This valuation gap is then used to determine an illustrative portfolio constraint.
+
+If the valuation gap is at least 20%, the system permits a VT allocation ceiling of 70%. Otherwise, the ceiling is reduced to 30%.
+
+Under the baseline assumptions, Eli Lilly's negative valuation gap triggers the more restrictive 30% ceiling.
+
+The portfolio optimizer is then executed again using this additional constraint.
+
+This demonstrates that a material output from the corporate finance component directly affects the investment management component.
+
+However, this relationship is an illustrative research assumption rather than an empirically validated investment rule.
+
+The Streamlit application provides an interface that allows the user to modify key assumptions without directly editing the Python code.
+
+These include the WACC, revenue growth adjustment, reference share price, portfolio estimation window, annual portfolio fee, expected return adjustment, and minimum liquidity reserve.
+
+The application displays the corporate valuation, portfolio results, risk warnings, and committee recommendation.
+
+It also allows users to download the results in JSON format for documentation and reproducibility.
+
+The generative AI component is designed to translate the numerical outputs into a concise committee explanation.
+
+The facts function extracts the relevant financial results.
+
+The prompt function provides those results to the language model with explicit restrictions against introducing new numerical claims.
+
+The guard function checks the generated response for unsupported numbers and prohibited trading language.
+
+The API function is designed to connect to Purdue GenAI Studio. Because of my local environment restrictions, I used the documented manual fallback instead of claiming successful API execution.
+
+To evaluate the technical reliability of the system, automated tests were implemented to check the financial calculations, integration behavior, AI guard, and Streamlit application.
+
+The verified GitHub Actions run successfully completed nine tests.
+
+One initial failure occurred because the inherited corporate model required a historical financial data file that was missing from the repository.
+
+After restoring that file from Project 1, the automated tests passed.
+
+The repository also contains saved execution outputs, allowing a reviewer to inspect the financial results without running the application.
+
+For my human AI-off sensitivity exercise, I selected WACC as the material input.
+
+I committed my prediction before the planned execution, changing WACC from 9% to 10.5%, an increase of 150 basis points.
+
+My prediction was that increasing WACC would reduce Eli Lilly's intrinsic value and potentially affect the investment decision.
+
+However, a discrepancy remains between the supplied execution results and the verified repository baseline. Therefore, I cannot represent the changed-input execution as independently verified.
+
+This is an outstanding validation limitation.
+
+The primary technical accomplishment of this project is creating a reproducible connection between corporate valuation and portfolio optimization.
+
+Although the system successfully demonstrates integration, further financial validation and independent review are required before it should be approved for live investment decisions.
